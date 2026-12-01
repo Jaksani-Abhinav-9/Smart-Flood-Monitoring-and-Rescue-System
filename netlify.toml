@@ -1,0 +1,12 @@
+# Static site: pages link to each other across folders (e.g. ../Citizen Users/home.html),
+# so the whole repository is published as-is with no build step.
+[build]
+  base = ""
+  publish = "."
+  command = ""
+
+# Send visitors at the site root to the landing page.
+[[redirects]]
+  from = "/"
+  to = "/Main_starter/main.html"
+  status = 302
